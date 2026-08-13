@@ -5,25 +5,12 @@ export default function About() {
     <section className="section" id="about">
       <div className="section-head">
         <div>
-          <p className="eyebrow">About &amp; experience</p>
-          <h2 className="section-title">How I got here</h2>
+          <p className="eyebrow">Experience &amp; about</p>
+          <h2 className="section-title">Where I've worked</h2>
         </div>
       </div>
 
       <div className="about-grid">
-        <div className="about-copy">
-          {about.paragraphs.map((p, i) => (
-            <p key={i}>{p}</p>
-          ))}
-          <ul className="skills">
-            {skills.map((s) => (
-              <li className="skill-pill" key={s}>
-                {s}
-              </li>
-            ))}
-          </ul>
-        </div>
-
         <div className="timeline">
           {experience.map((job) => (
             <div className="timeline-item" key={job.role + job.org}>
@@ -37,6 +24,19 @@ export default function About() {
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="about-copy">
+          {about.paragraphs.map((p, i) => (
+            <p key={i}>{p}</p>
+          ))}
+          <ul className="skills">
+            {skills.map((s) => (
+              <li className="skill-pill" key={s}>
+                {s}
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>
