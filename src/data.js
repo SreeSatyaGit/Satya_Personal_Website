@@ -3,6 +3,8 @@
 // Nothing else needs to change for basic customization.
 // ─────────────────────────────────────────────────────────────
 
+const withBase = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\//, "")}`;
+
 export const profile = {
   name: "Satya Nandivada",
   role: "Software Engineer",
@@ -11,7 +13,7 @@ export const profile = {
     "I build secure, scalable platform services — authorization middleware, identity orchestration, and cloud-native infrastructure that hold up under real production traffic.",
   email: "sreesatyanandivada@gmail.com",
   phone: "207-252-2806",
-  resumeUrl: "/resume.pdf",
+  resumeUrl: withBase("/resume.pdf"),
   socials: [
     { label: "GitHub", href: "https://github.com/SreeSatyaGit" },
     { label: "Portfolio", href: "https://deepomap.com/satya" },
@@ -20,13 +22,13 @@ export const profile = {
 };
 
 export const affiliations = [
-  { name: "Techstars NYC", logo: "/logos/techstars-nyc.jpeg" },
-  { name: "NSF", logo: "/logos/nsf.png" },
-  { name: "NIH", logo: "/logos/nih.png" },
-  { name: "Conduent", logo: "/logos/conduent.png" },
-  { name: "Northeastern University", logo: "/logos/northeastern.png" },
-  { name: "Power Dime", logo: "/logos/power-dime.png" },
-  { name: "IEEE", logo: "/logos/ieee.png" },
+  { name: "Techstars NYC", logo: withBase("/logos/techstars-nyc.jpeg") },
+  { name: "NSF", logo: withBase("/logos/nsf.png") },
+  { name: "NIH", logo: withBase("/logos/nih.png") },
+  { name: "Conduent", logo: withBase("/logos/conduent.png") },
+  { name: "Northeastern University", logo: withBase("/logos/northeastern.png") },
+  { name: "Power Dime", logo: withBase("/logos/power-dime.png") },
+  { name: "IEEE", logo: withBase("/logos/ieee.png") },
 ];
 
 export const work = [
@@ -129,12 +131,12 @@ export const press = [
 
 export const highlights = [
   {
-    image: "/techstars.jpg",
+    image: withBase("/techstars.jpg"),
     caption: "Accepted into Techstars New York City",
     detail: "Power Dime, Mar 2026",
   },
   {
-    image: "/icsb.jpg",
+    image: withBase("/icsb.jpg"),
     caption: "Presenting BRAF-resistance research at ICSB 2024",
     detail: "IIT Bombay — oral presentation",
   },
